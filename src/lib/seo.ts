@@ -49,10 +49,8 @@ export const DEFAULT_METADATA: Metadata = {
       "Quality cleaning and personal-care essentials for homes, offices, schools, and businesses across Nigeria.",
     images: [
       {
-        url: BRAND_IMAGES.collectionHero,
-        width: 1344,
-        height: 756,
-        alt: "Complete Comfort Wash product collection",
+        url: "/sec.png",
+        alt: "Comfort Wash",
       },
     ],
   },
@@ -61,7 +59,7 @@ export const DEFAULT_METADATA: Metadata = {
     title: "COMFORT WASH — Clean Home. Healthy Family. Happier You.",
     description:
       "Explore Comfort Wash Liquid Soap, Air Freshener, Bleach, Izal, Body Vaseline, Hair Shampoo & Conditioner.",
-    images: [BRAND_IMAGES.collectionHero],
+    images: ["/sec.png"],
   },
   robots: {
     index: true,
